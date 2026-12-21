@@ -1,0 +1,9 @@
+# Send links to the old pages to the matching section of the new one-page site
+/cybersecurity       /#services  301
+/cybersecurity.html  /#services  301
+/ai-solutions        /#ai        301
+/ai-solutions.html   /#ai        301
+/about               /#about     301
+/about.html          /#about     301
+/contact             /#contact   301
+/contact.html        /#contact   301
